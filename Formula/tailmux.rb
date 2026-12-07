@@ -5,20 +5,20 @@
 class Tailmux < Formula
   desc "Run multiple isolated Tailscale tailnets at once, routed by hostname suffix"
   homepage "https://tailmux.app"
-  version "0.3.0"
+  version "0.4.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://assets.tailmux.app/tailmux_0.3.0_darwin_amd64.tar.gz"
-      sha256 "c13498ef6a9678bd73dc81c7fbe2acdc4e63e4ee796db00fe8c2802f9fecc8a3"
+      url "https://assets.tailmux.app/tailmux_0.4.0_darwin_amd64.tar.gz"
+      sha256 "a42185d332c0adb8890162c9444f60f9143ab1c4bd6458c8bae440aea644baf7"
 
       define_method(:install) do
         bin.install "tailmux"
       end
     end
     if Hardware::CPU.arm?
-      url "https://assets.tailmux.app/tailmux_0.3.0_darwin_arm64.tar.gz"
-      sha256 "4ee1d300486f7ed941fab76a4709a223ad5ec1efc866d4a7eb780d1b020104fa"
+      url "https://assets.tailmux.app/tailmux_0.4.0_darwin_arm64.tar.gz"
+      sha256 "d85d9538ab1d7016e0bd323e7dc87cc78c508c4e70e4c879a5fedb9433cb53e1"
 
       define_method(:install) do
         bin.install "tailmux"
@@ -28,15 +28,15 @@ class Tailmux < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://assets.tailmux.app/tailmux_0.3.0_linux_amd64.tar.gz"
-      sha256 "84225e247fcdd8fef1985f1e130daf02bc2a8031254a9318a2aaa357033e42d8"
+      url "https://assets.tailmux.app/tailmux_0.4.0_linux_amd64.tar.gz"
+      sha256 "b5622d21e47748e18fc7660212bf99eb75637032f7623f5c7339f07f69cca898"
       define_method(:install) do
         bin.install "tailmux"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://assets.tailmux.app/tailmux_0.3.0_linux_arm64.tar.gz"
-      sha256 "96e4fff3cef1279e77dd49348cf07abf5b89fed26b575719e50abff97b4bd758"
+      url "https://assets.tailmux.app/tailmux_0.4.0_linux_arm64.tar.gz"
+      sha256 "06cb5202d264b489efe9daaf15a69beee49fcfd9ac387e424861b71d52f44283"
       define_method(:install) do
         bin.install "tailmux"
       end
