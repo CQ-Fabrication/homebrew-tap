@@ -1,8 +1,8 @@
 # This file is updated by the release workflow of CQ-Fabrication/tailmux.
 # Manual edits will be overwritten on the next release.
 cask "tailmux" do
-  version "0.3.0"
-  sha256 "5244c620f7e1236d276e272af6db97943f4e6c288c011064b2773930fdc5b12a"
+  version "0.4.0"
+  sha256 "70678d00185b225baf9fc0d6589aa91c188f8b3526de649307a9ae8d18d3f71e"
 
   url "https://assets.tailmux.app/TailMux-#{version}-macos-universal.dmg"
   name "TailMux"
